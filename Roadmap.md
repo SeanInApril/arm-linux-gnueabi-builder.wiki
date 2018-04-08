@@ -1,0 +1,5 @@
+1.more platforms should be supported
+    e.g. cygiwn
+
+2.more combinations should be tested
+    see the page
