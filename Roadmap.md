@@ -2,4 +2,4 @@
     e.g. cygiwn
 
 2.more combinations should be tested
-    see the page
+    see the page https://github.com/SeanInApril/arm-linux-gnueabi-builder/wiki/More-combinations-will-be-tested!
