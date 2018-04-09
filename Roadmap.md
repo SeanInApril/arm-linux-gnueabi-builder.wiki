@@ -7,3 +7,5 @@
 
 3.more options will be added
     e.g. big endian/hardware floatpoint
+
+4.maybe, uclibc should be added in?
