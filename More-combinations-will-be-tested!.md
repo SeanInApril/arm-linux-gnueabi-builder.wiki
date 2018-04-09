@@ -11,3 +11,9 @@ Test combinations:
     glibc-2.26
     gdb-8.0
     linux-4.9.36
+
+More options can be found at:
+
+https://mirrors.tuna.tsinghua.edu.cn/gnu/
+
+https://mirrors.tuna.tsinghua.edu.cn/kernel/
