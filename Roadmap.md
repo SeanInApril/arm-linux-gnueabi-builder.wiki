@@ -8,3 +8,5 @@
     e.g. big endian/hardware floatpoint
 
 4.maybe, uclibc should be added in?
+
+5.aarch64
